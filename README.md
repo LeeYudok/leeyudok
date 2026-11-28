@@ -15,7 +15,9 @@ AI 개발 환경 설정부터 화면 기획과 UI 구현까지, 직접 만들고
 | 프로젝트 | Stars | 하는 일 |
 | --- | --- | --- |
 | [agents-scaffold](https://github.com/LeeYudok/agents-scaffold) | ![GitHub stars](https://img.shields.io/github/stars/LeeYudok/agents-scaffold?style=flat-square) | **AI 코딩 에이전트 프로젝트 초기 설정.** Claude Code 중심으로 에이전트·스킬·스택 프리셋과 pre-commit 검사를 구성합니다. Codex·Gemini용 AGENTS.md, 설치 안내와 회귀 테스트를 제공합니다. |
-| [doksam-skills](https://github.com/LeeYudok/doksam-skills) | ![GitHub stars](https://img.shields.io/github/stars/LeeYudok/doksam-skills?style=flat-square) | **화면 기획부터 구현까지 연결하는 에이전트 스킬.** Claude Code·Codex·Antigravity에서 UX/UI 화면설계서와 Business Rules를 만들고 후속 구현으로 연결합니다. 산출물 미리보기와 설치 안내를 제공합니다. |
+| [dok3-orchestrator](https://github.com/LeeYudok/dok3-orchestrator) | ![GitHub stars](https://img.shields.io/github/stars/LeeYudok/dok3-orchestrator?style=flat-square) | **여러 AI 코딩 에이전트에 작업을 위임하는 Go 기반 CLI·MCP·A2A 오케스트레이터.** Codex·Claude Code·Antigravity·Pi·Hermes를 대상으로 작업별 Git 워크트리, 그룹 단위 병렬 위임, Git 파일 체크포인트를 제공합니다. |
+| [llmgw](https://github.com/LeeYudok/llmgw) | ![GitHub stars](https://img.shields.io/github/stars/LeeYudok/llmgw?style=flat-square) | **OpenAI 호환 공급자를 묶는 Go 기반 LLM 게이트웨이.** 순서가 있는 라우트, 폴백, 재시도와 동시성 제어를 구성합니다. [한국어 매뉴얼](https://github.com/LeeYudok/llmgw/blob/main/docs/MANUAL.ko.md) |
+| [skills](https://github.com/LeeYudok/skills) | ![GitHub stars](https://img.shields.io/github/stars/LeeYudok/skills?style=flat-square) | **현재 공개 중인 에이전트 스킬 카탈로그.** Claude Code·Codex·Antigravity·Pi·Hermes·OpenCode에서 쓰는 스킬을 모아 설치와 사용 방법을 안내합니다. |
 | [doksam-ui](https://github.com/LeeYudok/doksam-ui) | ![GitHub stars](https://img.shields.io/github/stars/LeeYudok/doksam-ui?style=flat-square) | **shadcn/ui 기반 UI 컴포넌트·패턴·템플릿 카탈로그.** 데모와 코드, 디자인 토큰을 확인하고 shadcn 레지스트리로 설치할 수 있습니다. [라이브 카탈로그](https://ui.doksam.com) |
 
 ### 함께 만드는 개발·운영 도구
@@ -66,7 +68,9 @@ AI 개발 환경 설정부터 화면 기획과 UI 구현까지, 직접 만들고
 I work on backend development and self-hosted infrastructure, and I build tools for AI coding agents and developer automation. I develop services in TypeScript, Node.js, and Go, then deploy and monitor them on my own Linux servers with rootless Podman, nginx, PostgreSQL, Prometheus, Grafana, and Loki.
 
 - [agents-scaffold](https://github.com/LeeYudok/agents-scaffold) — Project setup for AI coding agents, centered on Claude Code: agents, skills, stack presets, and pre-commit checks, plus AGENTS.md for Codex and Gemini.
-- [doksam-skills](https://github.com/LeeYudok/doksam-skills) — Agent skills for Claude Code, Codex, and Antigravity that turn UX/UI screen specs and business rules into implementation.
+- [dok3-orchestrator](https://github.com/LeeYudok/dok3-orchestrator) — A Go CLI, MCP, and A2A orchestrator that delegates work to Codex, Claude Code, Antigravity, Pi, and Hermes, with per-job Git worktrees, grouped parallel delegation, and Git file checkpoints.
+- [llmgw](https://github.com/LeeYudok/llmgw) — A Go gateway for OpenAI-compatible providers with ordered routes, fallback, retries, and concurrency controls. [Korean manual](https://github.com/LeeYudok/llmgw/blob/main/docs/MANUAL.ko.md)
+- [skills](https://github.com/LeeYudok/skills) — The current public agent skills catalog for Claude Code, Codex, Antigravity, Pi, Hermes, and OpenCode.
 - [doksam-ui](https://github.com/LeeYudok/doksam-ui) — A catalog of shadcn/ui-based components, patterns, and templates, installable from a shadcn registry. [Live catalog](https://ui.doksam.com)
 - [finguard](https://github.com/LeeYudok/finguard) — A GitLab merge request security code review bot built with Go, Semgrep, and reviewdog.
 - [oracle-us7ascii-jdbc](https://github.com/LeeYudok/oracle-us7ascii-jdbc) — A Java JDBC driver wrapper that fixes broken EUC-KR Korean text in Oracle US7ASCII databases.
